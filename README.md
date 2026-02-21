@@ -13,7 +13,7 @@
 - Member 2: [NAVAMI M S] - [LBSITW]
 
 ### Hosted Project Link
-[mention your project hosted link here]
+https://github.com/navamims/Play-Mate.git
 
 ### Project Description
 [2-3 lines about what your project does]
