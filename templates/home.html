@@ -1,0 +1,20 @@
+<h2>Find Players</h2>
+
+<form method="GET">
+    <input type="text" name="sport" placeholder="Sport">
+    <input type="text" name="location" placeholder="Location">
+    <button type="submit">Search</button>
+</form>
+
+<hr>
+
+{% for user in users %}
+    <p>
+        {{ user.username }} - {{ user.sport }} - {{ user.location }}
+        <a href="{{ url_for('send_request', username=user.username) }}">
+            Connect
+        </a>
+    </p>
+{% endfor %}
+
+<a href="{{ url_for('logout') }}">Logout</a>

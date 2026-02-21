@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+}
+
+.center {
+    text-align: center;
+    margin-top: 100px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 15px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    text-decoration: none;
+}
+
+.green {
+    background: green;
+}
